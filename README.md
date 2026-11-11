@@ -1,3 +1,14 @@
+> **CultureReset fork of [frappe/helpdesk](https://github.com/frappe/helpdesk).** Modern, Streamlined, Free and Open Source Customer Service Software.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/frappe/helpdesk).
+>
+> The upstream README follows unchanged.
+
+---
+
 <div align="center" markdown="1">
 
 <img src=".github/hd-logo.svg" alt="Frappe Helpdesk logo" width="80"/>
